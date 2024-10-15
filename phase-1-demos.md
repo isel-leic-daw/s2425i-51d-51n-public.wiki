@@ -44,7 +44,7 @@ Respect the reserved time slots.
 * 11:15 - G11 (51008, 50964, 49424), https://github.com/isel-leic-daw/2024-daw-leic51d-g11-1
 * 11:30 - G14 (50453, 50472, 50476), https://github.com/isel-leic-daw/2024-daw-leic51d-g14-1
 * 11:45 - G04 (50546, 50561), https://github.com/isel-leic-daw/2024-daw-leic51d-g04-1
-* 12:00 - available, edit with repo URI and student numbers
+* 12:00 - G13 (53020, ), https://github.com/isel-leic-daw/2024-daw-leic51d-g13-1
 
 ## Calendar - LEIC51N
 
