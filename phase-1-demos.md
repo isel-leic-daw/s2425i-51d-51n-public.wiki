@@ -40,7 +40,7 @@ Respect the reserved time slots.
 * 10:00 - G10 (49462, 49465), https://github.com/isel-leic-daw/2024-daw-leic51d-g10-1
 * 10:15 - G06 (50464,50526,50528), https://github.com/isel-leic-daw/2024-daw-leic51d-g06-1
 * 10:30 - G07 (47245, 49367, 50533), https://github.com/isel-leic-daw/2024-daw-leic51d-g07-1
-* 11:00 - available, edit with repo URI and student numbers
+* 11:00 - G05 (50480, 50523), https://github.com/isel-leic-daw/2024-daw-leic51d-g05-1
 * 11:15 - G11 (51008, 50964, 49424), https://github.com/isel-leic-daw/2024-daw-leic51d-g11-1
 * 11:30 - G14 (50453, 50472, 50476), https://github.com/isel-leic-daw/2024-daw-leic51d-g14-1
 * 11:45 - G04 (50546, 50561), https://github.com/isel-leic-daw/2024-daw-leic51d-g04-1
