@@ -31,7 +31,7 @@ Respect the reserved time slots.
 * 12:45 - G02 (41504, 50536, 50553), https://github.com/isel-leic-daw/2024-daw-leic51d-g02-1
 * 13:00 - G01 (50539, 50554, 50565), https://github.com/isel-leic-daw/2024-daw-leic51d-g01
 * 13:15 - available, edit with repo URI and student numbers
-* 13:30 - available, edit with repo URI and student numbers
+* 13:30 - G08 (50532, 50470), https://github.com/isel-leic-daw/2024-daw-leic51d-g08-1
 
 ### Thursday, 2023-10-24
 
