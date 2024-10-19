@@ -61,7 +61,7 @@ Respect the reserved time slots.
 * 20:00 - available, edit with repo URI and student numbers
 * 20:15 - available, edit with repo URI and student numbers
 * 20:30 - GN02 (49519, 48064, 46927), https://github.com/isel-leic-daw/2024-daw-leic51n-gn02
-* 20:45 - available, edit with repo URI and student numbers
+* 20:45 - GN11 (41475, 48296), https://github.com/isel-leic-daw/2024-daw-leic51n-gn011
 * 21:00 - GN06 (29203, 42525, 45826), https://github.com/isel-leic-daw/2024-daw-leic51n-gn06
 * 21:30 - GN07 (46021, 47279, 47813), https://github.com/isel-leic-daw/2024-daw-leic51n-gn07
 * 21:45 - GN12 (51332, 46020), https://github.com/isel-leic-daw/2024-daw-leic51n-gn12
