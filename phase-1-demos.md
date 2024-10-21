@@ -11,7 +11,7 @@ Some suggestions for the phase 1 project presentation:
     * If using `application/problem+json`, present the error types and the custom fields for each type.
     * Present examples of some request and response messages.
     * Present examples of the documentation.
-    * Present examples that use HTTP methods other than `GET` or `POST.
+    * Present examples that use HTTP methods other than `GET` or `POST`.
 * Present the relevant implementation details, starting on the MVC pipeline, the request handlers, the services, and finally the repositories and the database model.
 * Demonstrate the use of the backend service by doing a user journey, such as user creation, token creation, channel creation, message posting and observation, ...
 * Clearly state the GIT tag on which the demonstration is being done.
