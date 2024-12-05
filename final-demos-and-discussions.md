@@ -88,7 +88,7 @@ Respect the reserved time slots.
 
 * 19:00 - GN07(46021,47279, 47813) https://github.com/isel-leic-daw/2024-daw-leic51n-gn07
 * 20:00 - GN06 (29203, 42525), https://github.com/isel-leic-daw/2024-daw-leic51n-gn06
-* 21:00 - available, edit with group number, student numbers, and repository URL
+* 21:00 - GN02 (49519, 48064, 46927), https://github.com/isel-leic-daw/2024-daw-leic51n-gn02
 * 22:00 - available, edit with group number, student numbers, and repository URL
 
 ### Discussions - Saturday, 2025-01-04
