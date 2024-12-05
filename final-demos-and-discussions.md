@@ -1,0 +1,107 @@
+# Calendar for final demonstrations and discussions
+
+* Reserve a time slot for the presentation (15 minutes) and a time slot for the discussion (1 hour).
+
+## Presentation suggestions:
+
+Some suggestions for the final project presentation:
+
+* Clearly state any changes to the backend component since phase 1.
+* Clearly state the GIT tag on which the demonstration is being done.
+* Clearly state the main design and implementation challenges.
+* Aim for a 10 minute presentation, in order to leave some room for questions and answers. The plan is to start a new presentation every 15 minutes.
+
+The presentations will be done in the classroom. However we will use a Zoom session for screen sharing (using muted audio). 
+
+Respect the reserved time slots.
+
+## Calendar - LEIC51D
+
+### Presentations - Monday, 2024-12-09
+
+* 12:45 - available, edit with group number, student numbers, and repository URL
+* 13:00 - available, edit with group number, student numbers, and repository URL
+* 13:15 - available, edit with group number, student numbers, and repository URL
+* 13:30 - available, edit with group number, student numbers, and repository URL
+* 13:45 - available, edit with group number, student numbers, and repository URL
+
+### Presentations - Thursday, 2023-12-12
+
+* 09:30 - available, edit with group number, student numbers, and repository URL
+* 09:45 - available, edit with group number, student numbers, and repository URL
+* 10:00 - available, edit with group number, student numbers, and repository URL
+* 10:15 - available, edit with group number, student numbers, and repository URL
+* 10:30 - available, edit with group number, student numbers, and repository URL
+* 11:00 - available, edit with group number, student numbers, and repository URL
+* 11:15 - available, edit with group number, student numbers, and repository URL
+* 11:30 - available, edit with group number, student numbers, and repository URL
+* 11:45 - available, edit with group number, student numbers, and repository URL
+* 12:00 - available, edit with group number, student numbers, and repository URL
+
+### Discussions - Monday, 2024-12-16
+
+* 13:00 - available, edit with group number, student numbers, and repository URL
+* 14:00 - available, edit with group number, student numbers, and repository URL
+* 15:00 - available, edit with group number, student numbers, and repository URL
+* 16:00 - available, edit with group number, student numbers, and repository URL
+* 17:00 - available, edit with group number, student numbers, and repository URL
+
+### Discussions - Thursday, 2024-12-18
+
+* 08:30 - available, edit with group number, student numbers, and repository URL
+* 09:30 - available, edit with group number, student numbers, and repository URL
+* 10:30 - available, edit with group number, student numbers, and repository URL
+* 11:30 - available, edit with group number, student numbers, and repository URL
+
+### Discussions - Monday, 2024-12-23
+
+* 13:00 - available, edit with group number, student numbers, and repository URL
+* 14:00 - available, edit with group number, student numbers, and repository URL
+* 15:00 - available, edit with group number, student numbers, and repository URL
+* 16:00 - available, edit with group number, student numbers, and repository URL
+* 17:00 - available, edit with group number, student numbers, and repository URL
+
+## Calendar - LEIC51N
+
+### Presentations - Monday, 2024-12-16
+
+* 18:30 - available, edit with group number, student numbers, and repository URL
+* 18:45 - available, edit with group number, student numbers, and repository URL
+* 19:00 - available, edit with group number, student numbers, and repository URL
+* 19:15 - available, edit with group number, student numbers, and repository URL
+* 19:30 - available, edit with group number, student numbers, and repository URL
+
+### Presentations - Thursday, 2024-12-19
+
+* 20:00 - available, edit with group number, student numbers, and repository URL
+* 20:15 - available, edit with group number, student numbers, and repository URL
+* 20:30 - available, edit with group number, student numbers, and repository URL
+* 20:45 - available, edit with group number, student numbers, and repository URL
+* 21:00 - available, edit with group number, student numbers, and repository URL
+* 21:30 - available, edit with group number, student numbers, and repository URL
+* 21:45 - available, edit with group number, student numbers, and repository URL
+* 22:00 - available, edit with group number, student numbers, and repository URL
+* 22:15 - available, edit with group number, student numbers, and repository URL
+* 22:30 - available, edit with group number, student numbers, and repository URL
+
+### Discussions - Monday, 2024-12-23
+
+* 19:00 - available, edit with group number, student numbers, and repository URL
+* 20:00 - available, edit with group number, student numbers, and repository URL
+* 21:00 - available, edit with group number, student numbers, and repository URL
+* 22:00 - available, edit with group number, student numbers, and repository URL
+
+### Discussions - Saturday, 2025-01-04
+
+* 09:00 - available, edit with group number, student numbers, and repository URL
+* 10:00 - available, edit with group number, student numbers, and repository URL
+* 11:00 - available, edit with group number, student numbers, and repository URL
+* 12:00 - available, edit with group number, student numbers, and repository URL
+* 13:00 - available, edit with group number, student numbers, and repository URL
+
+### Discussions - Monday, 2025-01-06
+
+* 19:00 - available, edit with group number, student numbers, and repository URL
+* 20:00 - available, edit with group number, student numbers, and repository URL
+* 21:00 - available, edit with group number, student numbers, and repository URL
+* 22:00 - available, edit with group number, student numbers, and repository URL
