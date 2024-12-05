@@ -43,7 +43,7 @@ Respect the reserved time slots.
 * 13:00 - available, edit with group number, student numbers, and repository URL
 * 14:00 - available, edit with group number, student numbers, and repository URL
 * 15:00 - G02 (41504, 50536, 50553), https://github.com/isel-leic-daw/2024-daw-leic51d-g02-1
-* 16:00 - available, edit with group number, student numbers, and repository URL
+* 16:00 - G07 (47245, 49367, 50533), https://github.com/isel-leic-daw/2024-daw-leic51d-g07-1
 * 17:00 - available, edit with group number, student numbers, and repository URL
 
 ### Discussions - Thursday, 2024-12-19
@@ -58,7 +58,7 @@ Respect the reserved time slots.
 * 13:00 - G10 (49462, 49465), https://github.com/isel-leic-daw/2024-daw-leic51d-g10-1
 * 14:00 - G08 (50532, 50470), https://github.com/isel-leic-daw/2024-daw-leic51d-g08-1
 * 15:00 - G03 (50518, 50521), https://github.com/isel-leic-daw/2024-daw-leic51d-g03-1
-* 16:00 - G07 (47245, 49367, 50533), https://github.com/isel-leic-daw/2024-daw-leic51d-g07-1
+* 16:00 - available, edit with group number, student numbers, and repository URL
 * 17:00 - available, edit with group number, student numbers, and repository URL
 
 ## Calendar - LEIC51N
