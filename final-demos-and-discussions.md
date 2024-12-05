@@ -55,7 +55,7 @@ Respect the reserved time slots.
 
 ### Discussions - Monday, 2024-12-23
 
-* 13:00 - available, edit with group number, student numbers, and repository URL
+* 13:00 - G03 (50518, 50521), https://github.com/isel-leic-daw/2024-daw-leic51d-g03-1
 * 14:00 - available, edit with group number, student numbers, and repository URL
 * 15:00 - available, edit with group number, student numbers, and repository URL
 * 16:00 - available, edit with group number, student numbers, and repository URL
