@@ -49,7 +49,7 @@ Respect the reserved time slots.
 ### Discussions - Thursday, 2024-12-19
 
 * 08:30 - G05 (50523, 50480), https://github.com/orgs/isel-leic-daw/teams/g05-1
-* 09:30 - available, edit with group number, student numbers, and repository URL
+* 09:30 - G09 (49417,49454,50055), https://github.com/isel-leic-daw/2024-daw-leic51d-g09-1 
 * 10:30 - G06 (50464, 50526, 50528), https://github.com/isel-leic-daw/2024-daw-leic51d-g06-1
 * 11:30 - G11 (49424, 50964, 51008), https://github.com/isel-leic-daw/2024-daw-leic51d-g11-1
 
