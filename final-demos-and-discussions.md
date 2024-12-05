@@ -1,6 +1,6 @@
 # Calendar for final demonstrations and discussions
 
-* Reserve a time slot for the presentation (15 minutes) and a time slot for the discussion (1 hour).
+* Reserve time slots for both the presentation (15 minutes, public, classroom) and the discussion (1 hour, private, room F0.20).
 
 ## Presentation suggestions:
 
@@ -46,7 +46,7 @@ Respect the reserved time slots.
 * 16:00 - available, edit with group number, student numbers, and repository URL
 * 17:00 - available, edit with group number, student numbers, and repository URL
 
-### Discussions - Thursday, 2024-12-18
+### Discussions - Thursday, 2024-12-19
 
 * 08:30 - available, edit with group number, student numbers, and repository URL
 * 09:30 - available, edit with group number, student numbers, and repository URL
