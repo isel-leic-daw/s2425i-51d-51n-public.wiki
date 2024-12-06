@@ -59,7 +59,7 @@ Respect the reserved time slots.
 * 14:00 - G08 (50532, 50470), https://github.com/isel-leic-daw/2024-daw-leic51d-g08-1
 * 15:00 - G03 (50518, 50521), https://github.com/isel-leic-daw/2024-daw-leic51d-g03-1
 * 16:00 - G14 (50453, 50472, 50476), https://github.com/isel-leic-daw/2024-daw-leic51d-g14-1
-* 17:00 - G04, (50546,50561), https://github.com/isel-leic-daw/2024-daw-leic51d-g04-1
+* 17:00 - G04 (50546,50561), https://github.com/isel-leic-daw/2024-daw-leic51d-g04-1
 
 ## Calendar - LEIC51N
 
