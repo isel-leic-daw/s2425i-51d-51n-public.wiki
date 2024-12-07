@@ -23,7 +23,7 @@ Respect the reserved time slots.
 * 13:00 - available, edit with group number, student numbers, and repository URL
 * 13:15 - available, edit with group number, student numbers, and repository URL
 * 13:30 - G14 (50453, 50472, 50476), https://github.com/isel-leic-daw/2024-daw-leic51d-g14-1
-* 13:45 - available, edit with group number, student numbers, and repository URL
+* 13:45 - G01 (50539, 50554, 50565), https://github.com/isel-leic-daw/2024-daw-leic51d-g01
 
 ### Presentations - Thursday, 2023-12-12
 
