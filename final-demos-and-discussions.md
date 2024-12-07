@@ -101,7 +101,7 @@ Respect the reserved time slots.
 
 ### Discussions - Monday, 2025-01-06
 
-* 19:00 - GN08, (49983) 
+* 19:00 - GN08, (49983), https://github.com/isel-leic-daw/2024-daw-leic51n-gn08
 * 20:00 - GN13, (29199), https://github.com/isel-leic-daw/2024-daw-leic51n-gn13
 * 21:00 - G05, (44794, 48062), https://github.com/isel-leic-daw/2024-daw-leic51n-gn05
 * 22:00 - GN10 (23602, 25918), https://github.com/isel-leic-daw/2024-daw-leic51n-gn10
