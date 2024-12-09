@@ -36,7 +36,7 @@ Respect the reserved time slots.
 * 11:15 - G09 (49417,49454, 50055, https://github.com/isel-leic-daw/2024-daw-leic51d-g09-1
 * 11:30 - G11 (49424, 50964, 51008), https://github.com/isel-leic-daw/2024-daw-leic51d-g11-1
 * 11:45 - G10 (49462, 49465), https://github.com/isel-leic-daw/2024-daw-leic51d-g10-1
-* 12:00 - G05 (50523, 50480), https://github.com/orgs/isel-leic-daw/teams/g05-1
+* 12:00 - G05 (50523, 50480), https://github.com/isel-leic-daw/2024-daw-leic51d-g05-1
 
 ### Discussions - Monday, 2024-12-16
 
@@ -48,7 +48,7 @@ Respect the reserved time slots.
 
 ### Discussions - Thursday, 2024-12-19
 
-* 08:30 - G05 (50523, 50480), https://github.com/orgs/isel-leic-daw/teams/g05-1
+* 08:30 - G05 (50523, 50480), https://github.com/isel-leic-daw/2024-daw-leic51d-g05-1
 * 09:30 - G09 (49417,49454,50055), https://github.com/isel-leic-daw/2024-daw-leic51d-g09-1 
 * 10:30 - G06 (50464, 50526, 50528), https://github.com/isel-leic-daw/2024-daw-leic51d-g06-1
 * 11:30 - G11 (49424, 50964, 51008), https://github.com/isel-leic-daw/2024-daw-leic51d-g11-1
