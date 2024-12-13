@@ -70,7 +70,7 @@ Respect the reserved time slots.
 * 18:45 - available, edit with group number, student numbers, and repository URL
 * 19:00 - available, edit with group number, student numbers, and repository URL
 * 19:15 - available, edit with group number, student numbers, and repository URL
-* 19:30 - available, edit with group number, student numbers, and repository URL
+* 19:30 - GN08, (49983), https://github.com/isel-leic-daw/2024-daw-leic51n-gn08
 
 ### Presentations - Thursday, 2024-12-19
 
